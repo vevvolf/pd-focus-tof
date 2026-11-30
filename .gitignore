@@ -1,0 +1,15 @@
+**/.gradle/
+**/.kotlin/
+**/build/
+**/__pycache__/
+**/local.properties
+/.idea/
+/.DS_Store
+/captures/
+*.apk
+*.tof
+/*.pklg
+/*.log
+/action_log.txt
+/BLEProbe.app/
+/xperia_*.png
